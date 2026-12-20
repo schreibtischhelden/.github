@@ -1,0 +1,6 @@
+{
+  "name": "Baseline check",
+  "description": "Checks the repository for the required community and security files.",
+  "iconName": "octicon shield",
+  "categories": ["Security"]
+}

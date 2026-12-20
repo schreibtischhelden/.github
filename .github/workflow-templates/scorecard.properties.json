@@ -1,0 +1,6 @@
+{
+  "name": "OpenSSF Scorecard",
+  "description": "Weekly supply-chain security score for public repositories.",
+  "iconName": "octicon shield-check",
+  "categories": ["Security"]
+}
