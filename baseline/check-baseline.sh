@@ -81,8 +81,10 @@ if [ "$pages" = 1 ]; then
   done
 fi
 
-# Left-over template placeholders
-left=$(grep -rIl --exclude-dir=.git --exclude-dir=node_modules --exclude='check-baseline.sh' '{{[A-Z_]\{3,\}}}' . 2>/dev/null | head -5)
+# Left-over template placeholders. Only the names the baseline templates use
+# count; other {{TOKENS}} (mock servers, template engines) are legitimate.
+names='ORG|REPO|OWNER_HANDLE|YEAR|SPONSORS_ACCOUNT|OPEN_COLLECTIVE|LIBERAPAY|FUNDING_URL|SECURITY_EMAIL|AI_INSTRUCTIONS_TAG|AI_INSTRUCTIONS_URL'
+left=$(grep -rIlE --exclude-dir=.git --exclude-dir=node_modules --exclude-dir=.ai-instructions --exclude='check-baseline.sh' "\{\{($names)\}\}" . 2>/dev/null | head -5)
 [ -z "$left" ] || fail "unreplaced {{PLACEHOLDER}} in: $(echo $left)"
 
 echo "--- $errors failure(s), $warns warning(s)"
