@@ -76,6 +76,12 @@ if [ "$pages" = 1 ]; then
       [ "$exp" \> "$now" ] || fail "$f is expired ($exp)"
     fi
   else warn "security.txt missing for the Pages site (.well-known/security.txt)"; fi
+  if [ -d .well-known ] || [ -d docs/.well-known ] || [ -d static/.well-known ] || [ -d public/.well-known ]; then
+    for w in .github/workflows/*.yml .github/workflows/*.yaml; do
+      [ -f "$w" ] && grep -q 'upload-pages-artifact' "$w" && ! grep -q 'include-hidden-files: *true' "$w" && \
+        warn "$w uses upload-pages-artifact without include-hidden-files: true (.well-known is skipped, security.txt returns 404)"
+    done
+  fi
   for c in _config.yml docs/_config.yml; do
     [ -f "$c" ] && ! grep -q 'well-known' "$c" && warn "$c does not include .well-known (Jekyll skips dot folders: include: [\".well-known\"])"
   done
