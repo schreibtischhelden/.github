@@ -9,7 +9,7 @@ basis by the community and the maintainers. There is no paid support.
 | You want to…                     | Please…                                                        |
 | -------------------------------- | -------------------------------------------------------------- |
 | Learn how to install or use it   | Read the repository's README and documentation first.          |
-| Ask a question or share an idea  | Start a discussion where the repository has them, otherwise open an issue. |
+| Ask a question or share an idea  | Start a discussion where the repository has them, otherwise use the feature request form. |
 | Report a bug                     | Open an issue using the bug report form.                       |
 | Suggest a feature                | Open an issue using the feature request form.                  |
 | Report a security vulnerability  | Follow the [security policy](https://github.com/schreibtischhelden/.github/blob/main/SECURITY.md). Do not open an issue. |

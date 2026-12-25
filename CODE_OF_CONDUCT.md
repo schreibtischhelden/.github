@@ -63,7 +63,7 @@ reported privately to the community leaders responsible for enforcement, the
 maintainers of the [Schreibtischhelden](https://github.com/schreibtischhelden)
 organization.
 
-Write to conduct.git@schreibtischhelden.net. Please do not use public issues.
+Write to <conduct.git@schreibtischhelden.net>. Please do not use public issues.
 Abuse that breaks GitHub's own rules can also be
 [reported to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam).
 
