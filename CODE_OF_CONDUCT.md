@@ -61,14 +61,9 @@ representative at an online or offline event.
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported privately to the community leaders responsible for enforcement, the
 maintainers of the [Schreibtischhelden](https://github.com/schreibtischhelden)
-organization:
+organization.
 
-1. Open the affected repository on GitHub and go to the **Security** tab.
-2. Select **Report a vulnerability** and start the title with
-   `Code of conduct:`. Only the maintainers can read the report.
-
-If a repository does not offer this form, open an issue that only asks for a
-private way to contact the maintainers, without any details of the incident.
+Write to conduct.git@schreibtischhelden.net. Please do not use public issues.
 Abuse that breaks GitHub's own rules can also be
 [reported to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam).
 

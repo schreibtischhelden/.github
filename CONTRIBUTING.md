@@ -78,9 +78,9 @@ BREAKING CHANGE: `config.json` is now `settings.json`
 
 ## Signed commits
 
-Please sign your commits with an SSH or GPG key that is registered as a signing
-key in your GitHub account, so that GitHub shows them as *Verified*. See
-GitHub's guide on
+Signed commits are required. Please sign your commits with an SSH or GPG key
+that is registered as a signing key in your GitHub account, so that GitHub
+shows them as *Verified*. Unsigned commits are not merged. See GitHub's guide on
 [signing commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits).
 
 ## GitHub Actions
