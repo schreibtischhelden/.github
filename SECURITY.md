@@ -25,9 +25,8 @@ Report them privately through GitHub's private vulnerability reporting:
 2. Go to the **Security** tab.
 3. Select **Report a vulnerability** and fill in the form.
 
-If a repository does not offer this form, open an issue that only asks for a
-private way to contact the maintainers, without any details of the
-vulnerability.
+If a repository does not offer this form, write to
+security.git@schreibtischhelden.net. Never put details in a public issue.
 
 Please include as much of the following as you can:
 
